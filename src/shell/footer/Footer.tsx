@@ -50,26 +50,44 @@ const Footer = () => {
     {
       icon: 'social/git' as const,
       iconSize: '20px',
-      text: 'Submit an issue',
-      url: 'https://github.com/autonomys/blockscout-frontend/issues',
+      text: 'Contribute',
+      url: 'https://github.com/blockscout/blockscout',
     },
     {
-      icon: 'social/git' as const,
+      icon: 'brands/pro_api' as const,
       iconSize: '20px',
-      text: 'Contribute',
-      url: 'https://github.com/autonomys',
+      text: 'Blockscout API',
+      url: 'https://dev.blockscout.com/?utm_source=blockscout&utm_medium=footer',
+    },
+    {
+      icon: 'brands/autoscout' as const,
+      iconSize: '20px',
+      text: 'Autoscout',
+      url: 'https://autoscout.blockscout.com',
+    },
+    {
+      icon: 'docs' as const,
+      iconSize: '20px',
+      text: 'Docs',
+      url: 'https://docs.blockscout.com',
     },
     {
       icon: 'social/twitter' as const,
       iconSize: '24px',
-      text: 'X (ex-Twitter)',
-      url: 'https://twitter.com/AutonomysNet',
+      text: 'X',
+      url: 'https://x.com/blockscout',
     },
     {
       icon: 'social/discord' as const,
       iconSize: '24px',
       text: 'Discord',
-      url: 'https://autonomys.xyz/discord',
+      url: 'https://discord.gg/3yAWj8TXV2',
+    },
+    {
+      icon: 'brands/blockscout' as const,
+      iconSize: '20px',
+      text: 'All chains',
+      url: 'https://chains.blockscout.com',
     },
   ].filter(Boolean);
 

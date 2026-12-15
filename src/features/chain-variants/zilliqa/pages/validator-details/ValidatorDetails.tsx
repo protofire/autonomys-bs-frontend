@@ -130,6 +130,7 @@ const ValidatorDetails = ({ data, isLoading }: Props) => {
       <DetailedInfo.ItemValue>
         <BlockEntity number={ data.stake_updated_at_block_number } isLoading={ isLoading }/>
       </DetailedInfo.ItemValue>
+
     </DetailedInfo.Container>
   );
 };

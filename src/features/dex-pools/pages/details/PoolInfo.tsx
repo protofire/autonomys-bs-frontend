@@ -141,6 +141,7 @@ const PoolInfo = ({ data, isPlaceholderData }: Props) => {
           { data.dex?.name ?? 'N/A' }
         </Skeleton>
       </DetailedInfo.ItemValue>
+
     </DetailedInfo.Container>
   );
 };

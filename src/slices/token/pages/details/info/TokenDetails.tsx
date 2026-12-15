@@ -252,21 +252,6 @@ const TokenDetails = ({ data, counters, isLoading, isLoadingCounters }: Props) =
           isLoading={ isLoading }
         />
       ) }
-
-      { (type !== 'ERC-20' && config.UI.views.nft.marketplaces.length === 0 && appActionData) && (
-        <>
-          <DetailedInfo.ItemLabel
-            hint="Link to the dapp"
-          >
-            Dapp
-          </DetailedInfo.ItemLabel>
-          <DetailedInfo.ItemValue
-            py="1px"
-          >
-            <AppActionButton data={ appActionData } height="30px" source="NFT collection"/>
-          </DetailedInfo.ItemValue>
-        </>
-      ) }
     </DetailedInfo.Container>
   );
 };

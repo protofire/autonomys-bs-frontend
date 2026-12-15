@@ -558,8 +558,8 @@ const TxDetails = ({ data, isLoading, socketStatus, noTxActions }: Props) => {
         <>
           <DetailedInfo.ItemLabel
             hint={ `
-            Base Fee refers to the network Base Fee at the time of the block,
-            while Max Fee & Max Priority Fee refer to the max amount a user is willing to pay
+            Base Fee refers to the network Base Fee at the time of the block, 
+            while Max Fee & Max Priority Fee refer to the max amount a user is willing to pay 
             for their tx & to give to the ${ getChainValidatorTitle() } respectively
           ` }
             isLoading={ isLoading }
